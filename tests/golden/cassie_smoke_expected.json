@@ -1,0 +1,17 @@
+{
+  "schema_version": "lgcs.golden.v1",
+  "asset_name": "mujoco_menagerie/agility_cassie/scene.xml",
+  "episode_steps": 96,
+  "model_nu": 10,
+  "max_stability_fall_rate": 0.05,
+  "max_nan_state_rate": 0.0,
+  "tracking_rmse_ctrl_mean_range": [
+    0.0,
+    0.25
+  ],
+  "reward_mean_range": [
+    0.5,
+    1.5
+  ],
+  "root_height_min_m_at_least": 0.2
+}

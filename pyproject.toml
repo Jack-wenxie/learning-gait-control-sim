@@ -1,0 +1,8 @@
+[project]
+name = "learning-gait-control-sim"
+version = "0.1.0"
+description = "Day-1 MuJoCo locomotion-control smoke evidence for the sports-control job portfolio."
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
